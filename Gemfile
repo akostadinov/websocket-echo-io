@@ -11,7 +11,7 @@ group :development, :test do
   gem "minitest", "~> 5.26"
   gem "mocha"
 
-  gem "rubocop", "~> 1.92"
+  gem "rubocop", "~> 1.93"
   gem "rubocop-minitest", require: false
   gem "rubocop-performance", require: false
   gem "rubocop-rake", require: false
