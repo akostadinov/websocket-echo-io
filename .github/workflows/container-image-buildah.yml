@@ -68,7 +68,7 @@ jobs:
         id: build-image
         # Pin to commit with OCIv1.Architecture fix (PR #207).
         # v3.1.0 and earlier have lowercase .architecture which breaks Go template evaluation.
-        uses: redhat-actions/buildah-build@5238cd4c452a8105346a7b411940367a562b64b0
+        uses: redhat-actions/buildah-build@fe349219661724c38ee6c7c550cf888f5516b32e
         with:
           tags: ${{ steps.meta.outputs.tags }}
           platforms: linux/amd64,linux/arm64
